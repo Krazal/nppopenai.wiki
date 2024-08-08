@@ -64,10 +64,10 @@ However you may use Ollama or PrivateGPT on localhost, but their availability ha
 
 ### **Q:** Does NppOpenAI support other plugins, like Python Script or NppExec?
 
-**A:** Currently no, but a task has been added to the [Project](https://github.com/users/Krazal/projects/1/views/1?pane=issue&itemId=64054670) of the plugin.
+**A:** Currently not, but a task has been added to the [Project](https://github.com/users/Krazal/projects/1/views/1?pane=issue&itemId=64054670) of the plugin.
 
 *** 
 
 ### **Q:** Does NppOpenAI support context (like previous paragraphs), multiple responses ([choices](https://platform.openai.com/docs/api-reference/completions/object#completions/object-choices)) etc.?
 
-**A:** No, but a GUI (config) for better UX is planned, and I have some ideas in my mind. ;)
+**A:** No, it doesn’t, but a GUI (config) for better UX is planned, and I’ve some ideas in my mind. ;)
