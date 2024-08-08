@@ -9,7 +9,7 @@
 **Answer:** If the [latest NppOpenAI release](https://github.com/Krazal/nppopenai/releases/latest) is newer than the available version in `Notepad++ » Plugins » Plugins Admin`, you may try installing the latest version manually.
 
 1. Open Notepad++ and click `?` menu » About Notepad++ (F1)
-2. Check out if you're using the 32-bit or 64-bit version of N++ (see the image below)
+2. Check out if you’re using the 32-bit or 64-bit version of N++ (see the image below)
 3. Download the appropriate NppOpenAI ZIP file from the [latest release](https://github.com/Krazal/nppopenai/releases/latest), e.g.:
     * In case of 32-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.0/NppOpenAI_x86.zip
     * In case of 64-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.0/NppOpenAI_x64.zip
@@ -37,7 +37,7 @@ There are some useful scenarios:
 
 ***
 
-### **Q:** How to fix OpenAI's error response: “The model `gpt-4` does not exist or you do not have access to it”?
+### **Q:** How to fix OpenAI’s error response: “The model `gpt-4` does not exist or you do not have access to it”?
 
 **A:** This may probably caused by some misconfiguration.
 
@@ -48,7 +48,7 @@ There are some useful scenarios:
 
 ***
 
-### **Q:** How to fix OpenAI's error response: “You exceeded your current quota…”?
+### **Q:** How to fix OpenAI’s error response: “You exceeded your current quota…”?
 
 **A:** Unfortunately OpenAI has a one-time “free tier” (trial?) mode which is available only for a few months after registration: https://community.openai.com/t/understanding-api-limits-and-free-tier/498517
 
