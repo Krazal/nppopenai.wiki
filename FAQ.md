@@ -48,6 +48,12 @@ There are some useful scenarios:
 
 ***
 
+### **Q:** What’s this warning: “The selected text is too long. Please select a text shorter than 2048 characters”?
+
+**A:** Unfortunately this is a Notepad++ limitation (bug?) as described in [#22](https://github.com/Krazal/nppopenai/issues/22) issue. However a workaround may work, if you enable chat (`Plugins » NppOpenAI » Chat: off`) and try to send your request in more steps (messages) complete with the appropriate [instructions](https://github.com/Krazal/nppopenai?tab=readme-ov-file#how-to-configure).
+
+***
+
 ### **Q:** How to fix OpenAI’s error response: “You exceeded your current quota…”?
 
 **A:** Unfortunately OpenAI has a one-time “free tier” (trial?) mode which is available only for a few months after registration: https://community.openai.com/t/understanding-api-limits-and-free-tier/498517
