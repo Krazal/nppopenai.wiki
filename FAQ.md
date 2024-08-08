@@ -58,7 +58,7 @@ However you may use Ollama or PrivateGPT on localhost, but their availability ha
 
 ### **Q:** Can I use localhost AI systems, like Ollama or PrivateGPT?
 
-**A:** Officially these systems are not supported, but e.g. you can use a PHP proxy to handle requests and responses. For more information and example code see the [#23](https://github.com/Krazal/nppopenai/issues/23) issue. For PrivateGPT use the `11434` port, like: `$ollama_url = 'http://localhost:8001/v1/chat/completions';` – for more information see the [Python SDK for PrivateGPT API](https://github.com/zylon-ai/pgpt-python).
+**A:** Officially these systems are not supported, but e.g. you can use a PHP proxy to handle requests and responses. For more information and example code see the [#23](https://github.com/Krazal/nppopenai/issues/23) issue. For PrivateGPT use the `8001` port, like: `$ollama_url = 'http://localhost:8001/v1/chat/completions';` – for more information see the [Python SDK for PrivateGPT API](https://github.com/zylon-ai/pgpt-python).
 
 ***
 
