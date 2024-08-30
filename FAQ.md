@@ -19,7 +19,7 @@
 
 If you get an error message and/or Notepad++ crashes, please try to remove the `NppOpenAI.ini` config file and/or create an empty `NppOpenAI_instructions` file (without extension) with UTF-16 LE BOM encoding _(last option in the Encoding menu)._
 
-![Notepad++ About window](https://private-user-images.githubusercontent.com/8446933/301121556-1fde30e2-c917-42b5-8f3d-4adf09515fb9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjMwNDA0NzksIm5iZiI6MTcyMzA0MDE3OSwicGF0aCI6Ii84NDQ2OTMzLzMwMTEyMTU1Ni0xZmRlMzBlMi1jOTE3LTQyYjUtOGYzZC00YWRmMDk1MTVmYjkucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDgwNyUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA4MDdUMTQxNjE5WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9ZDQwMDYxOGRmNTc3ZDM4ZGUzOGJmYTI4NTllYWZlYTRjNzNiNjY0ZjgxOWVjMGU5NDM5MDBkMzQ4NzQ3ZmRlMSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.xOPM8iH70if7NbIWzhwBibsacU8FU6EMBO62ipxo8O8)
+![Notepad++ About window](https://github.com/user-attachments/assets/d2181cae-7425-4417-8e04-6aeef2307de2)
 
 ***
 
