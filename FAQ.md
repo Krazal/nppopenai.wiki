@@ -11,8 +11,8 @@
 1. Open Notepad++ and click `?` menu » About Notepad++ (F1)
 2. Check out if you’re using the 32-bit or 64-bit version of N++ (see the image below)
 3. Download the appropriate NppOpenAI ZIP file from the [latest release](https://github.com/Krazal/nppopenai/releases/latest), e.g.:
-    * In case of 32-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.0/NppOpenAI_x86.zip
-    * In case of 64-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.0/NppOpenAI_x64.zip
+    * In case of 32-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.1/NppOpenAI_x86.zip
+    * In case of 64-bit Notepad++: https://github.com/Krazal/nppopenai/releases/download/v0.4.0.1/NppOpenAI_x64.zip
 4. Close Notepad++
 5. Unzip the files to the plugin folder, e.g. `C:\Program Files (x86)\Notepad++\plugins\NppOpenAI\` with overwriting the existing ones
 6. Try to reopen Notepad++
